@@ -1,0 +1,681 @@
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\appsettings.Development.json
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\appsettings.json
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\CarRentalSystemSeparation.staticwebassets.runtime.json
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\CarRentalSystemSeparation.staticwebassets.endpoints.json
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\CarRentalSystemSeparation.exe
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\CarRentalSystemSeparation.deps.json
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\CarRentalSystemSeparation.runtimeconfig.json
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\CarRentalSystemSeparation.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\CarRentalSystemSeparation.pdb
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Azure.Core.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Azure.Identity.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Humanizer.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Mono.TextTemplating.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.ClientModel.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.CodeDom.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Composition.Convention.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Composition.Hosting.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Composition.Runtime.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Composition.TypedParts.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Drawing.Common.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Formats.Asn1.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Memory.Data.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Runtime.Caching.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Security.Permissions.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Text.Json.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Windows.Extensions.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.csproj.AssemblyReference.cache
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.GeneratedMSBuildEditorConfig.editorconfig
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.AssemblyInfoInputs.cache
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.AssemblyInfo.cs
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.csproj.CoreCompileInputs.cache
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.MvcApplicationPartsAssemblyInfo.cache
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.RazorAssemblyInfo.cache
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.RazorAssemblyInfo.cs
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\scopedcss\bundle\CarRentalSystemSeparation.styles.css
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\scopedcss\projectbundle\CarRentalSystemSeparation.bundle.scp.css
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\xuq7qu7btm-b9sayid5wm.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\sxgfdhmnbk-61n19gt1b8.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\87cskhv49e-xtxxf3hu2r.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\zilupl1xgq-bqjiyaj88i.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\smp8lzcsyr-c2jlpeoesf.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\krtimg9klm-erw9l3u2r3.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\rw2yns3rle-aexeepp0ev.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\qpiy56elg7-d7shbmvgxk.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\6gaq6b1ln1-ausgxo2sd3.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\83lllubj7o-k8d9w2qqmf.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\qg9ikkasfx-cosvhxvwiu.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\wqoyoa65eg-ub07r2b239.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\vz4z3ppd6b-fvhpjtyr6v.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\x0swbyedgp-b7pk76d08c.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\k1lp1eln5d-fsbi9cje9m.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\crj21sf98i-rzd6atqjts.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\ldipe5r6vh-ee0r1s7dh0.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\5bvisjz9i4-dxx9fxp4il.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\zusjbxtegb-jd9uben2k1.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\sisf58dhog-khv3u5hwcm.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\4xs4y73w9e-r4e9w2rdcm.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\gbs2mqnavf-lcd1t2u6c8.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\r0yy7246ww-c2oey78nd0.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\ul8n2rv9gg-tdbxkamptv.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\r6f6axrec5-j5mq2jizvt.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\iqa92jicfq-06098lyss8.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\aiktef6x9k-nvvlpmu67g.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\g0u23yxopw-s35ty4nyc5.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\jlknf5sx7h-pj5nd1wqec.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\kfsbtwfh7i-46ein0sx1k.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\owjorde5nt-v0zj4ognzu.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\u0lmvd2lnx-37tfw0ft22.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\45ul3zjtk0-hrwsygsryq.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\m6yyvkd3vq-pk9g2wxc8p.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\xv6094tbe1-ft3s53vfgj.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\951z792va4-6cfz1n2cew.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\akcclhpiq6-6pdc2jztkx.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\n0ozkmgcx6-493y06b0oq.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\3usl78o5qu-iovd86k7lj.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\vqz94uhtv8-vr1egmr9el.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\44g208qmsl-kbrnm935zg.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\0k0cx9pizz-jj8uyg4cgr.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\5segdpmc0d-y7v9cxd14o.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\4ie3quu1f8-notf2xhcfb.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\51lblu4n1h-h1s4sie4z3.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\85rftijpp6-63fj8s7r0e.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\8y72v7qkpc-0j3bgjxly4.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\i14n2ezrd1-47otxtyo56.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\nkhkcov9m3-4v8eqarkd7.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\g83nv6rpbr-356vix0kms.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\0fbqn8pgrs-83jwlth58m.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\8urgszvl0i-mrlpezrjn3.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\zg62f9zjnt-lzl9nlhx6b.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\22ybw8zb7f-ag7o75518u.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\35x7acm0c9-x0q3zqp4vz.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\4ptwp3qd5o-0i3buxo5is.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\45qmjf72fq-o1o13a6vjx.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\7tui3tmz6n-ttgo8qnofa.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\br2oer9ggs-2z0ns9nrw6.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\5e4r03i77w-muycvpuwrr.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\qnj5o0c605-87fc7y1x7t.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\dv6fdcqxtz-mlv21k5csn.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\gyrn1xf37p-rtjlbuy6cn.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\5ggi2ofsn6-rtjlbuy6cn.gz
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\staticwebassets.build.json
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\staticwebassets.build.json.cache
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\staticwebassets.development.json
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRenta.DC6FFB4B.Up2Date
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\refint\CarRentalSystemSeparation.dll
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.pdb
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.genruntimeconfig.cache
+G:\C#\source\repos\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\ref\CarRentalSystemSeparation.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\appsettings.Development.json
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\appsettings.json
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\CarRentalSystemSeparation.staticwebassets.runtime.json
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\CarRentalSystemSeparation.staticwebassets.endpoints.json
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\CarRentalSystemSeparation.exe
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\CarRentalSystemSeparation.deps.json
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\CarRentalSystemSeparation.runtimeconfig.json
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\CarRentalSystemSeparation.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\CarRentalSystemSeparation.pdb
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Azure.Core.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Azure.Identity.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Humanizer.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Mono.TextTemplating.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.ClientModel.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.CodeDom.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Composition.Convention.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Composition.Hosting.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Composition.Runtime.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Composition.TypedParts.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Drawing.Common.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Formats.Asn1.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Memory.Data.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Runtime.Caching.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Security.Permissions.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Text.Json.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Windows.Extensions.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.csproj.AssemblyReference.cache
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.GeneratedMSBuildEditorConfig.editorconfig
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.AssemblyInfoInputs.cache
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.AssemblyInfo.cs
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.csproj.CoreCompileInputs.cache
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.MvcApplicationPartsAssemblyInfo.cache
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.RazorAssemblyInfo.cache
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.RazorAssemblyInfo.cs
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\scopedcss\bundle\CarRentalSystemSeparation.styles.css
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\scopedcss\projectbundle\CarRentalSystemSeparation.bundle.scp.css
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\xuq7qu7btm-b9sayid5wm.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\sxgfdhmnbk-61n19gt1b8.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\87cskhv49e-xtxxf3hu2r.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\zilupl1xgq-bqjiyaj88i.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\smp8lzcsyr-c2jlpeoesf.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\krtimg9klm-erw9l3u2r3.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\rw2yns3rle-aexeepp0ev.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\qpiy56elg7-d7shbmvgxk.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\6gaq6b1ln1-ausgxo2sd3.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\83lllubj7o-k8d9w2qqmf.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\qg9ikkasfx-cosvhxvwiu.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\wqoyoa65eg-ub07r2b239.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\vz4z3ppd6b-fvhpjtyr6v.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\x0swbyedgp-b7pk76d08c.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\k1lp1eln5d-fsbi9cje9m.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\crj21sf98i-rzd6atqjts.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\ldipe5r6vh-ee0r1s7dh0.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\5bvisjz9i4-dxx9fxp4il.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\zusjbxtegb-jd9uben2k1.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\sisf58dhog-khv3u5hwcm.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\4xs4y73w9e-r4e9w2rdcm.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\gbs2mqnavf-lcd1t2u6c8.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\r0yy7246ww-c2oey78nd0.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\ul8n2rv9gg-tdbxkamptv.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\r6f6axrec5-j5mq2jizvt.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\iqa92jicfq-06098lyss8.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\aiktef6x9k-nvvlpmu67g.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\g0u23yxopw-s35ty4nyc5.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\jlknf5sx7h-pj5nd1wqec.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\kfsbtwfh7i-46ein0sx1k.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\owjorde5nt-v0zj4ognzu.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\u0lmvd2lnx-37tfw0ft22.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\45ul3zjtk0-hrwsygsryq.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\m6yyvkd3vq-pk9g2wxc8p.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\xv6094tbe1-ft3s53vfgj.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\951z792va4-6cfz1n2cew.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\akcclhpiq6-6pdc2jztkx.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\n0ozkmgcx6-493y06b0oq.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\3usl78o5qu-iovd86k7lj.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\vqz94uhtv8-vr1egmr9el.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\44g208qmsl-kbrnm935zg.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\0k0cx9pizz-jj8uyg4cgr.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\5segdpmc0d-y7v9cxd14o.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\4ie3quu1f8-notf2xhcfb.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\51lblu4n1h-h1s4sie4z3.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\85rftijpp6-63fj8s7r0e.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\8y72v7qkpc-0j3bgjxly4.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\i14n2ezrd1-47otxtyo56.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\nkhkcov9m3-4v8eqarkd7.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\g83nv6rpbr-356vix0kms.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\0fbqn8pgrs-83jwlth58m.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\8urgszvl0i-mrlpezrjn3.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\zg62f9zjnt-lzl9nlhx6b.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\22ybw8zb7f-ag7o75518u.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\35x7acm0c9-x0q3zqp4vz.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\4ptwp3qd5o-0i3buxo5is.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\45qmjf72fq-o1o13a6vjx.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\7tui3tmz6n-ttgo8qnofa.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\br2oer9ggs-2z0ns9nrw6.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\5e4r03i77w-muycvpuwrr.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\qnj5o0c605-87fc7y1x7t.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\dv6fdcqxtz-mlv21k5csn.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\gyrn1xf37p-rtjlbuy6cn.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\5ggi2ofsn6-rtjlbuy6cn.gz
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\staticwebassets.build.json
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\staticwebassets.build.json.cache
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\staticwebassets.development.json
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRenta.DC6FFB4B.Up2Date
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\refint\CarRentalSystemSeparation.dll
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.pdb
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.genruntimeconfig.cache
+F:\ASP.NET Web App MVC\backup\CarRentalSystemSeparation\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\ref\CarRentalSystemSeparation.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\appsettings.Development.json
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\appsettings.json
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\CarRentalSystemSeparation.staticwebassets.endpoints.json
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\CarRentalSystemSeparation.staticwebassets.runtime.json
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\CarRentalSystemSeparation.exe
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\CarRentalSystemSeparation.deps.json
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\CarRentalSystemSeparation.runtimeconfig.json
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\CarRentalSystemSeparation.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\CarRentalSystemSeparation.pdb
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Azure.Core.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Azure.Identity.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Humanizer.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\Mono.TextTemplating.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.ClientModel.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.CodeDom.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Composition.Convention.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Composition.Hosting.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Composition.Runtime.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Composition.TypedParts.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Drawing.Common.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Formats.Asn1.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Memory.Data.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Runtime.Caching.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Security.Permissions.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Text.Json.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\System.Windows.Extensions.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.csproj.AssemblyReference.cache
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.GeneratedMSBuildEditorConfig.editorconfig
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.AssemblyInfoInputs.cache
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.AssemblyInfo.cs
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.csproj.CoreCompileInputs.cache
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.MvcApplicationPartsAssemblyInfo.cache
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.RazorAssemblyInfo.cache
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.RazorAssemblyInfo.cs
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\scopedcss\bundle\CarRentalSystemSeparation.styles.css
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\scopedcss\projectbundle\CarRentalSystemSeparation.bundle.scp.css
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\xuq7qu7btm-b9sayid5wm.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\sxgfdhmnbk-61n19gt1b8.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\87cskhv49e-xtxxf3hu2r.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\zilupl1xgq-bqjiyaj88i.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\smp8lzcsyr-c2jlpeoesf.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\krtimg9klm-erw9l3u2r3.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\rw2yns3rle-aexeepp0ev.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\qpiy56elg7-d7shbmvgxk.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\6gaq6b1ln1-ausgxo2sd3.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\83lllubj7o-k8d9w2qqmf.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\qg9ikkasfx-cosvhxvwiu.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\wqoyoa65eg-ub07r2b239.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\vz4z3ppd6b-fvhpjtyr6v.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\x0swbyedgp-b7pk76d08c.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\k1lp1eln5d-fsbi9cje9m.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\crj21sf98i-rzd6atqjts.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\ldipe5r6vh-ee0r1s7dh0.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\5bvisjz9i4-dxx9fxp4il.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\zusjbxtegb-jd9uben2k1.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\sisf58dhog-khv3u5hwcm.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\4xs4y73w9e-r4e9w2rdcm.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\gbs2mqnavf-lcd1t2u6c8.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\r0yy7246ww-c2oey78nd0.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\ul8n2rv9gg-tdbxkamptv.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\r6f6axrec5-j5mq2jizvt.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\iqa92jicfq-06098lyss8.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\aiktef6x9k-nvvlpmu67g.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\g0u23yxopw-s35ty4nyc5.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\jlknf5sx7h-pj5nd1wqec.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\kfsbtwfh7i-46ein0sx1k.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\owjorde5nt-v0zj4ognzu.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\u0lmvd2lnx-37tfw0ft22.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\45ul3zjtk0-hrwsygsryq.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\m6yyvkd3vq-pk9g2wxc8p.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\xv6094tbe1-ft3s53vfgj.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\951z792va4-6cfz1n2cew.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\akcclhpiq6-6pdc2jztkx.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\n0ozkmgcx6-493y06b0oq.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\3usl78o5qu-iovd86k7lj.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\vqz94uhtv8-vr1egmr9el.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\44g208qmsl-kbrnm935zg.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\0k0cx9pizz-jj8uyg4cgr.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\5segdpmc0d-y7v9cxd14o.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\4ie3quu1f8-notf2xhcfb.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\51lblu4n1h-h1s4sie4z3.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\85rftijpp6-63fj8s7r0e.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\8y72v7qkpc-0j3bgjxly4.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\i14n2ezrd1-47otxtyo56.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\nkhkcov9m3-4v8eqarkd7.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\g83nv6rpbr-356vix0kms.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\0fbqn8pgrs-83jwlth58m.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\8urgszvl0i-mrlpezrjn3.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\zg62f9zjnt-lzl9nlhx6b.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\22ybw8zb7f-ag7o75518u.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\35x7acm0c9-x0q3zqp4vz.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\4ptwp3qd5o-0i3buxo5is.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\45qmjf72fq-o1o13a6vjx.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\7tui3tmz6n-ttgo8qnofa.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\br2oer9ggs-2z0ns9nrw6.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\5e4r03i77w-muycvpuwrr.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\qnj5o0c605-87fc7y1x7t.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\dv6fdcqxtz-mlv21k5csn.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\gyrn1xf37p-rtjlbuy6cn.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\compressed\5ggi2ofsn6-rtjlbuy6cn.gz
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\staticwebassets.build.json
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\staticwebassets.build.json.cache
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\staticwebassets.development.json
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRenta.DC6FFB4B.Up2Date
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\refint\CarRentalSystemSeparation.dll
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.pdb
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\CarRentalSystemSeparation.genruntimeconfig.cache
+\\Win-l5p4vhg1lf0\student##\ASP.NET Core MVC\26.07.2025\CarRentalSystemSeparation\CarRentalSystemSeparation\obj\Debug\net9.0\ref\CarRentalSystemSeparation.dll
